@@ -4,7 +4,7 @@ AI-powered ATS Resume Analyzer built using Streamlit, NLP, and Machine Learning.
 
 ---
 
-## 🚀 Features
+##  Features
 
 - ATS Score Calculation
 - Resume vs Job Description Matching
@@ -19,7 +19,7 @@ AI-powered ATS Resume Analyzer built using Streamlit, NLP, and Machine Learning.
 
 ---
 
-## 🧠 Tech Stack
+##  Tech Stack
 
 - Python
 - Streamlit
@@ -31,7 +31,7 @@ AI-powered ATS Resume Analyzer built using Streamlit, NLP, and Machine Learning.
 
 ---
 
-## 📂 Project Structure
+##  Project Structure
 
 ```bash
 AI-Resume-Analyzer/
@@ -43,7 +43,7 @@ AI-Resume-Analyzer/
 
 ---
 
-## ⚙️ Installation
+##  Installation
 
 ### Clone Repository
 
@@ -61,7 +61,7 @@ pip install -r requirements.txt
 
 ---
 
-## ▶️ Run Application
+##  Run Application
 
 ```bash
 streamlit run app.py
@@ -69,7 +69,7 @@ streamlit run app.py
 
 ---
 
-## 📦 Requirements
+##  Requirements
 
 ```txt
 streamlit
@@ -83,7 +83,7 @@ numpy
 
 ---
 
-## 📊 Features Included
+##  Features Included
 
 - ATS Gauge Meter
 - Score Breakdown
@@ -94,7 +94,7 @@ numpy
 
 ---
 
-## 🔥 Future Improvements
+##  Future Improvements
 
 - Gemini/OpenAI Integration
 - AI Resume Rewriting
@@ -104,12 +104,12 @@ numpy
 
 ---
 
-## 💼 Resume Description
+##  Resume Description
 
 > Developed an AI-powered ATS Resume Analyzer using Streamlit, NLP, and Machine Learning to evaluate resume-job description compatibility through semantic similarity, keyword analysis, and skill matching.
 
 ---
 
-## 👨‍💻 Author
+##  Author
 
 Niranjana
