@@ -94,15 +94,6 @@ numpy
 
 ---
 
-##  Future Improvements
-
-- Gemini/OpenAI Integration
-- AI Resume Rewriting
-- Resume PDF Export
-- Interview Question Generator
-- Resume Chatbot
-
----
 
 ##  Resume Description
 
