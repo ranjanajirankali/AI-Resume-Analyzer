@@ -1,4 +1,4 @@
-# AI Resume Analyzer ⚡
+# AI Resume Analyzer
 
 AI-powered ATS Resume Analyzer built using Streamlit, NLP, and Machine Learning.
 
